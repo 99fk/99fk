@@ -1,8 +1,7 @@
-## 📦 Main Project
+## 📦 Main Projects
 
-### 🔧 [Toolbox Deluxe](https://github.com/99fk/toolbox-deluxe)
-Modular container for web-based utilities.  
-Import, organize and execute tools locally or via IPFS.
+### [Web OS](https://github.com/99fk/web-os)
+### [Toolbox Deluxe](https://github.com/99fk/toolbox-deluxe)
 
 ---
 
